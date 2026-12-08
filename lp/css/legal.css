@@ -1,0 +1,105 @@
+/* Paginas legais (privacidade, termos, cookies, mentions). Mesmo mundo visual da LP:
+   teal #01725F, creme #F9F8F0, amarelo #FCFBCE, DM Serif Display nos titulos, Montserrat no texto. */
+*, *::before, *::after { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0;
+  background: #F9F8F0;
+  color: #1d2a26;
+  font: 400 16px/1.65 "Montserrat", system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+a { color: #01725F; text-underline-offset: 2px; }
+a:focus-visible, button:focus-visible { outline: 3px solid #E0A419; outline-offset: 2px; }
+
+.lg-top {
+  background: #01725F;
+  padding: 14px 20px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 4px 16px;
+}
+.lg-top a { color: #FCFBCE; text-decoration: none; }
+.lg-brand { font-family: "DM Serif Display", Georgia, serif; font-size: 19px; line-height: 1.2; }
+.lg-back {
+  font-size: 14px;
+  font-weight: 600;
+  text-decoration: underline !important;
+  padding: 10px 0;
+}
+
+.lg-main { padding: 36px 20px 56px; }
+.lg-doc { max-width: 760px; margin: 0 auto; }
+.lg-doc h1 {
+  margin: 0 0 8px;
+  font-family: "DM Serif Display", Georgia, serif;
+  font-weight: 400;
+  font-size: 34px;
+  line-height: 1.12;
+  color: #01725F;
+}
+.lg-doc h2 {
+  margin: 40px 0 10px;
+  padding-top: 18px;
+  border-top: 1px solid #DCD8BE;
+  font-family: "DM Serif Display", Georgia, serif;
+  font-weight: 400;
+  font-size: 24px;
+  line-height: 1.2;
+  color: #0B4F43;
+}
+.lg-doc h3 { margin: 26px 0 8px; font-size: 17px; font-weight: 700; color: #0B4F43; }
+.lg-doc p, .lg-doc ul, .lg-doc ol { margin: 0 0 14px; }
+.lg-doc ul, .lg-doc ol { padding-left: 22px; }
+.lg-doc li { margin-bottom: 6px; }
+.lg-doc li::marker { color: #01725F; }
+.lg-doc strong { font-weight: 700; }
+.lg-doc > p:first-of-type { color: #4c5a55; font-size: 14px; }
+
+.lg-table { margin: 10px 0 18px; overflow-x: auto; -webkit-overflow-scrolling: touch; }
+.lg-doc table {
+  width: 100%;
+  min-width: 520px;
+  border-collapse: collapse;
+  font-size: 14px;
+  line-height: 1.5;
+  background: #FFFFFF;
+}
+.lg-doc th, .lg-doc td { padding: 10px 12px; text-align: left; vertical-align: top; border-bottom: 1px solid #E4E1CC; }
+.lg-doc th { background: #FCFBCE; color: #0B4F43; font-weight: 700; }
+
+.lg-inline, .lg-foot button {
+  font: inherit;
+  font-weight: 700;
+  color: #01725F;
+  background: none;
+  border: 0;
+  padding: 0;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+  cursor: pointer;
+}
+
+.lg-foot {
+  background: #F7F7F1;
+  border-top: 1px solid #E4E1CC;
+  padding: 26px 20px 110px; /* espaco para o banner de cookies nao cobrir o ultimo link */
+  text-align: center;
+  font-size: 13px;
+  line-height: 1.6;
+  color: #3a3a36;
+}
+.lg-foot nav { display: flex; flex-wrap: wrap; justify-content: center; gap: 0 18px; margin-bottom: 10px; }
+.lg-foot nav a, .lg-foot nav button { display: inline-block; padding: 10px 2px; font-weight: 600; }
+.lg-foot nav a[aria-current="page"] { color: #1d2a26; text-decoration: none; }
+.lg-foot p { margin: 4px auto 0; max-width: 640px; }
+
+@media (min-width: 768px) {
+  .lg-top { padding: 16px max(24px, calc((100% - 760px) / 2)); }
+  .lg-main { padding: 56px 24px 80px; }
+  .lg-doc h1 { font-size: 44px; }
+  .lg-doc h2 { font-size: 27px; }
+  .lg-foot { padding-bottom: 40px; }
+}

@@ -1,0 +1,131 @@
+/* Banner de cookies (LP + paginas legais). Unidades em px: independe da escala rem da LP.
+   Aceitar e Recusar com o mesmo estilo (CNIL). Mobile: cartao baixo, rolagem interna, nunca tela cheia. */
+.cc {
+  position: fixed;
+  z-index: 1000;
+  left: 8px;
+  right: 8px;
+  bottom: 8px;
+  max-width: 560px;
+  font-family: "Montserrat", system-ui, sans-serif;
+  color: #1d2a26;
+}
+.cc[hidden] { display: none; }
+.cc-box {
+  position: relative;
+  max-height: min(72vh, 560px);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  background: #FFFFFF;
+  border: 2px solid #01725F;
+  border-radius: 14px;
+  padding: 16px 16px 14px;
+  box-shadow: 0 8px 28px rgba(0, 0, 0, .22);
+}
+.cc-title {
+  margin: 0 32px 6px 0;
+  font-size: 16px;
+  font-weight: 700;
+  line-height: 1.3;
+  color: #01725F;
+}
+.cc-title:focus { outline: none; }
+.cc-title:focus-visible { outline: 2px solid #01725F; outline-offset: 2px; }
+.cc-text, .cc-cats p {
+  margin: 0;
+  font-size: 13px;
+  line-height: 1.5;
+}
+.cc a { color: #01725F; font-weight: 600; text-decoration: underline; text-underline-offset: 2px; }
+.cc-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 12px;
+}
+.cc-btn, .cc-alt {
+  flex: 1 1 0;
+  min-width: 0;
+  min-height: 44px;
+  padding: 10px 12px;
+  border-radius: 10px;
+  font: 600 14px/1.2 "Montserrat", system-ui, sans-serif;
+  cursor: pointer;
+}
+/* Aceitar e Recusar: identicos */
+.cc-btn { background: #01725F; color: #FFFFFF; border: 2px solid #01725F; }
+.cc-btn:hover { background: #015a4b; border-color: #015a4b; }
+.cc-alt { background: #FFFFFF; color: #01725F; border: 2px solid #01725F; }
+.cc-alt:hover { background: #F2F7F1; }
+.cc-btn:focus-visible, .cc-alt:focus-visible, .cc-x:focus-visible, .cc-switch:focus-visible, .cc a:focus-visible {
+  outline: 3px solid #E0A419;
+  outline-offset: 2px;
+}
+.cc-x {
+  position: absolute;
+  top: 6px;
+  right: 6px;
+  width: 44px;
+  height: 44px;
+  display: grid;
+  place-items: center;
+  background: none;
+  border: 0;
+  border-radius: 10px;
+  color: #1d2a26;
+  cursor: pointer;
+}
+.cc-x svg { width: 18px; height: 18px; }
+.cc-cats { list-style: none; margin: 8px 0 0; padding: 0; }
+.cc-cats li { padding: 10px 0; border-top: 1px solid #DCE6DF; }
+.cc-cats li:first-child { border-top: 0; }
+.cc-cat-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 4px;
+  font-size: 14px;
+  font-weight: 700;
+}
+label.cc-cat-head { cursor: pointer; min-height: 32px; }
+.cc-always { font-size: 12px; font-weight: 600; color: #01725F; white-space: nowrap; }
+/* interruptor: checkbox nativo (teclado e leitor de tela de graca) */
+.cc-switch {
+  appearance: none;
+  -webkit-appearance: none;
+  flex: none;
+  position: relative;
+  width: 46px;
+  height: 26px;
+  margin: 0;
+  border-radius: 26px;
+  background: #9AA5A0;
+  cursor: pointer;
+  transition: background .15s;
+}
+.cc-switch::after {
+  content: "";
+  position: absolute;
+  top: 3px;
+  left: 3px;
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  background: #FFFFFF;
+  transition: transform .15s;
+}
+.cc-switch:checked { background: #01725F; }
+.cc-switch:checked::after { transform: translateX(20px); }
+@media (max-width: 420px) {
+  .cc-btn, .cc-alt { padding: 8px 6px; font-size: 13px; }
+}
+@media (min-width: 768px) {
+  .cc { left: 24px; right: auto; bottom: 24px; width: 520px; }
+  .cc-box { padding: 20px 22px 18px; }
+  .cc-title { font-size: 17px; }
+  .cc-text, .cc-cats p { font-size: 13.5px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .cc-switch, .cc-switch::after { transition: none; }
+}

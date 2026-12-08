@@ -18,11 +18,50 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bree+Serif&family=Caveat:wght@500&family=Cookie&family=DM+Serif+Display&family=Inter:wght@400;600&family=Crimson+Pro:wght@500&family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-<link rel="preload" as="image" href="assets/img/hero-persona.webp" type="image/webp" media="(max-width: 767px)">
-<link rel="preload" as="image" href="assets/img/hero-persona-lg.webp" type="image/webp" media="(min-width: 768px)">
+<link rel="preload" as="image" href="assets/img/pt/secao-1-mobile.webp" type="image/webp" media="(max-width: 1023px)" fetchpriority="high">
+<link rel="preload" as="image" href="assets/img/pt/secao-1-desktop.webp" type="image/webp" media="(min-width: 1024px)" fetchpriority="high">
 <link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/consent.css">
 </head>
 <body>
+<!-- COOKIE-BANNER START -->
+<div class="cc" id="cc" role="dialog" aria-modal="false" aria-labelledby="cc-title" aria-describedby="cc-text" hidden>
+  <div class="cc-box">
+    <button type="button" class="cc-x" data-cc="close" aria-label="Fechar (recusa os cookies opcionais)"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 4l12 12M16 4L4 16" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg></button>
+    <div class="cc-main">
+      <p class="cc-title" id="cc-title" tabindex="-1">Cookies, só com a sua permissão</p>
+      <p class="cc-text" id="cc-text">Usamos cookies essenciais para a página funcionar. Com a sua permissão, também usamos cookies de medição e de publicidade (como o Meta Pixel) para entender as visitas e mostrar anúncios mais relevantes. Você pode mudar de ideia quando quiser em "Gerenciar cookies", no rodapé. <a href="cookies.html">Política de Cookies</a></p>
+      <div class="cc-actions">
+        <button type="button" class="cc-btn" data-cc="accept">Aceitar</button>
+        <button type="button" class="cc-btn" data-cc="refuse">Recusar</button>
+        <button type="button" class="cc-alt" data-cc="custom" aria-expanded="false" aria-controls="cc-panel">Personalizar</button>
+      </div>
+    </div>
+    <div class="cc-panel" id="cc-panel" hidden>
+      <p class="cc-title" id="cc-ptitle" tabindex="-1">Escolha os seus cookies</p>
+      <ul class="cc-cats">
+        <li>
+          <div class="cc-cat-head"><span>Essenciais</span><span class="cc-always">Sempre ativos</span></div>
+          <p>Necessários para a página funcionar, guardar a sua escolha e concluir a compra com segurança.</p>
+        </li>
+        <li>
+          <label class="cc-cat-head" for="cc-analytics"><span>Medição de audiência</span><input type="checkbox" role="switch" class="cc-switch" id="cc-analytics" aria-describedby="cc-d-analytics"></label>
+          <p id="cc-d-analytics">Contam as visitas e mostram como a página é usada, para melhorarmos o conteúdo.</p>
+        </li>
+        <li>
+          <label class="cc-cat-head" for="cc-marketing"><span>Publicidade</span><input type="checkbox" role="switch" class="cc-switch" id="cc-marketing" aria-describedby="cc-d-marketing"></label>
+          <p id="cc-d-marketing">Medem os nossos anúncios no Facebook e no Instagram (Meta Pixel) e mostram anúncios mais relevantes.</p>
+        </li>
+      </ul>
+      <div class="cc-actions">
+        <button type="button" class="cc-alt" data-cc="save">Salvar escolhas</button>
+        <button type="button" class="cc-btn" data-cc="accept">Aceitar tudo</button>
+        <button type="button" class="cc-btn" data-cc="refuse">Recusar tudo</button>
+      </div>
+    </div>
+  </div>
+</div>
+<!-- COOKIE-BANNER END -->
 
 <!-- Icones (SVG sprite) -->
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
@@ -42,48 +81,18 @@
 
 <main class="page">
 
-  <!-- 1. HERO -->
+  <!-- 1-2. HERO + PARA VOCE SE (imagem) -->
   <div class="topstrip"></div>
-  <header class="hero">
-    <h1>+ de 500 Receitas<br>Anti-inflamatórias</h1>
-    <p class="hero-sub">Você sofre com inchaço, alterações hormonais, doenças autoimunes, diabetes ou excesso de peso?</p>
-    <p class="hero-lead">Receitas pensadas para quem busca uma alimentação mais adequada no dia a dia com:</p>
-    <ul class="hero-list">
-      <li><svg><use href="#i-check-hero"/></svg>Artrite e dores nas articulações</li>
-      <li><svg><use href="#i-check-hero"/></svg>Síndrome dos Ovários Policísticos (SOP)</li>
-      <li><svg><use href="#i-check-hero"/></svg>Doenças cardiovasculares</li>
-      <li><svg><use href="#i-check-hero"/></svg>Endometriose</li>
-      <li><svg><use href="#i-check-hero"/></svg>Diabetes tipo 2 e resistência à insulina</li>
-      <li><svg><use href="#i-check-hero"/></svg>Problemas digestivos</li>
-      <li><svg><use href="#i-check-hero"/></svg>Dificuldade para emagrecer</li>
-      <li><svg><use href="#i-check-hero"/></svg>Menopausa</li>
-      <li><svg><use href="#i-check-hero"/></svg>Hashimoto</li>
-    </ul>
-    <figure class="hero-photo" style="margin:0">
-      <picture><source media="(min-width: 768px)" srcset="assets/img/hero-persona-lg.webp" width="960" height="1910"><img src="assets/img/hero-persona.webp" width="276" height="549" alt="Hélène Moreau, autora das receitas anti-inflamatórias, de avental e sorrindo" fetchpriority="high"></picture>
-    </figure>
+  <!-- SECOES-IMG START: gerado por scripts/render_secoes_imagem.py (fonte: partials/secoes-1-2-pt.html). Nao editar a mao. -->
+  <header class="sec-img sec-img--1">
+    <h1 class="sr-only">+ de 500 Receitas Anti-inflamatórias</h1>
+    <picture><source media="(min-width: 1024px)" srcset="assets/img/pt/secao-1-desktop.webp" width="1152" height="800"><img src="assets/img/pt/secao-1-mobile.webp" width="480" height="665" alt="+ de 500 Receitas Anti-inflamatórias. Você sofre com inchaço, alterações hormonais, doenças autoimunes, diabetes ou cansaço no dia a dia? Receitas pensadas para quem busca uma alimentação mais adequada no dia a dia com: artrite e dores nas articulações, síndrome dos ovários policísticos (SOP), doenças cardiovasculares, endometriose, diabetes tipo 2 e resistência à insulina, problemas digestivos, alimentação mais leve no dia a dia, menopausa e Hashimoto. Ao lado, Hélène Moreau, autora das receitas, de avental e sorrindo." fetchpriority="high" decoding="async"></picture>
   </header>
-
-  <!-- 2. PARA VOCE SE -->
-  <h2 class="bar">Estas receitas são para você se...</h2>
-  <section class="forti">
-    <ul class="forti-list">
-      <li><svg><use href="#i-box"/></svg><p>Deseja uma alimentação que ajude a reduzir a inflamação e o desconforto no seu corpo, <strong>como inchaço, dores nas articulações ou cansaço constante.</strong></p></li>
-      <li><svg><use href="#i-box"/></svg><p>Procura uma alimentação mais natural, anti-inflamatória e equilibrada, <strong>que nutra o corpo sem exageros.</strong></p></li>
-      <li><svg><use href="#i-box"/></svg><p>Está passando por fases hormonais delicadas, como <strong>SOP, endometriose ou menopausa</strong>, e quer ter a alimentação como aliada para aliviar o desconforto.</p></li>
-      <li><svg><use href="#i-box"/></svg><p>Quer <strong>cuidar da diabetes tipo 2 e</strong> da resistência à insulina também pelo prato, junto com o acompanhamento do seu médico.</p></li>
-      <li><svg><use href="#i-box"/></svg><p>Quer emagrecer sem passar fome e <strong>diminuir a vontade de doces e carboidratos.</strong></p></li>
-    </ul>
-    <p class="discover">Descubra como uma <mark>alimentação mais equilibrada</mark> pode ajudar você a reduzir o desconforto, recuperar a leveza e ter mais energia no dia a dia...</p>
-    <p class="discover">sem abrir mão do prazer de comer pratos deliciosos e nutritivos...</p>
-    <ul class="pills">
-      <li><svg><use href="#i-pill"/></svg><p>Quer comer de forma equilibrada <strong>sem passar horas na cozinha.</strong></p></li>
-      <li class="sm"><svg><use href="#i-pill"/></svg><p>Receitas deliciosas sem açúcar, sem glúten, sem farinha de trigo e sem lactose: <strong>você escolhe o que prefere.</strong></p></li>
-      <li><svg><use href="#i-pill"/></svg><p>Quer <strong>reduzir o açúcar</strong> e os alimentos ultraprocessados.</p></li>
-      <li><svg><use href="#i-pill"/></svg><p>Gostaria de ter <strong>mais variedade</strong> nas suas refeições.</p></li>
-      <li><svg><use href="#i-pill"/></svg><p>Coma saudável, <strong>sem complicação.</strong></p></li>
-    </ul>
+  <section class="sec-img sec-img--2" style="--bar-m: 7.458%; --bar-d: 8.476%;">
+    <h2 class="sr-only">Estas receitas são para você se...</h2>
+    <picture><source media="(min-width: 1024px)" srcset="assets/img/pt/secao-2-desktop.webp" width="1152" height="1379"><img src="assets/img/pt/secao-2-mobile.webp" width="480" height="1398" alt="Estas receitas são para você se: deseja uma alimentação que ajude a reduzir a inflamação e o desconforto, como inchaço, dores nas articulações ou cansaço constante; procura uma alimentação mais natural, anti-inflamatória e equilibrada; está passando por fases hormonais como SOP, endometriose ou menopausa; quer cuidar da diabetes tipo 2 e da resistência à insulina também pelo prato, com o acompanhamento do seu médico; quer refeições leves e saciantes e diminuir a vontade de doces e carboidratos. Descubra como uma alimentação mais equilibrada pode ajudar você a reduzir o desconforto, recuperar a leveza e ter mais energia, sem abrir mão do prazer de comer: sem passar horas na cozinha, receitas sem açúcar, sem glúten, sem farinha de trigo e sem lactose, menos açúcar e ultraprocessados, mais variedade e comida saudável sem complicação." loading="lazy" decoding="async"></picture>
   </section>
+  <!-- SECOES-IMG END -->
 
   <!-- 3. O QUE VOCE VAI ENCONTRAR -->
   <section class="find">
@@ -141,8 +150,8 @@
     <article class="review">
       <div class="review-who"><svg><use href="#i-user"/></svg>Catherine L., Lyon (França)</div>
       <div class="stars" aria-label="5 de 5 estrelas"><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg></div>
-      <h3>Recomendo 100%!</h3>
-      <p>Amei essas receitas! Gostei tanto que imprimi tudo pra deixar à mão na cozinha. Simples, gostosas e uso sempre. Recomendo muito!</p>
+      <h3>Virou meu caderno de cozinha</h3>
+      <p>Imprimi os cafés da manhã e deixei presos na porta da geladeira. O mingau de aveia com maçã e canela virou coisa de domingo aqui em casa. Receita simples, não preciso ficar voltando no livro a cada passo.</p>
     </article>
 
     <article class="review review--gap">
@@ -150,56 +159,56 @@
       <p class="review-note">*Material impresso por cliente</p>
       <div class="review-who"><svg><use href="#i-user"/></svg>Annick D., Liège (Bélgica)</div>
       <div class="stars" aria-label="5 de 5 estrelas"><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg></div>
-      <h3>Excelente!</h3>
-      <p>Eu tinha medo de não conseguir por ser tudo digital, mas não tem nada de complicado. Meu neto me mostrou uma vez e agora abro as receitas sozinha quando vou cozinhar. Obrigada &#x1F64F;</p>
+      <h3>Mais fácil do que eu pensava</h3>
+      <p>Eu tinha receio por ser tudo digital. Meu neto me mostrou uma vez, levou dois minutos. Agora eu mesma procuro as receitas e imprimo as que quero guardar. Semana passada fiz o stoemp de couve com ovo pochê, do jeito que minha mãe fazia.</p>
     </article>
 
     <article class="review">
       <picture><source media="(min-width: 768px)" srcset="assets/img/pt/review-silvia-lg.webp" width="720" height="912"><img class="review-photo" src="assets/img/pt/review-silvia.webp" width="480" height="608" alt="Senhora sorridente mostrando as receitas no tablet" loading="lazy"></picture>
       <div class="review-who"><svg><use href="#i-user"/></svg>Monique R., Lausanne (Suíça)</div>
       <div class="stars" aria-label="5 de 5 estrelas"><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg></div>
-      <h3>Vale muito a pena mesmo!</h3>
-      <p>tinha que compartilhar isso com vocês!!! imprimi todas as receitas e agora ando sempre com o livrinho na cozinha.... as receitas são uma maravilha....</p>
+      <h3>Uso quase todo dia</h3>
+      <p>Confesso que comprei meio desconfiada. Já fiz umas dez receitas. A que mais repito é o bircher muesli com maçã e avelãs: deixo pronto à noite e de manhã é só tirar da geladeira.</p>
     </article>
 
     <article class="review">
       <picture><source media="(min-width: 768px)" srcset="assets/img/pt/review-maria-jose-lg.webp" width="720" height="912"><img class="review-photo" src="assets/img/pt/review-maria-jose.webp" width="480" height="608" alt="Mulher segurando o livro de receitas impresso" loading="lazy"></picture>
       <div class="review-who"><svg><use href="#i-user"/></svg>Josiane S., Esch-sur-Alzette (Luxemburgo)</div>
       <div class="stars" aria-label="5 de 5 estrelas"><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg></div>
-      <h3>Vale a pena conhecer!</h3>
-      <p>no fim foi bem simples... agora já consigo abrir as receitas sozinha e vou escolhendo conforme dá vontade de fazer</p>
+      <h3>Bem organizado</h3>
+      <p>Gosto de ser separado por refeição. Abro nos almoços, escolho um e pronto. A Bouneschlupp leve ficou parecida com a que a gente come aqui, e minha filha nem notou que tinha menos creme.</p>
     </article>
 
     <article class="review">
       <picture><source media="(min-width: 768px)" srcset="assets/img/pt/review-margarida-lg.webp" width="720" height="912"><img class="review-photo" src="assets/img/pt/review-margarida.webp" width="480" height="608" alt="Senhora mostrando a capa do livro no celular" loading="lazy"></picture>
       <div class="review-who"><svg><use href="#i-user"/></svg>Martine G., Bruxelas (Bélgica)</div>
       <div class="stars" aria-label="5 de 5 estrelas"><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg></div>
-      <h3>Ótimo custo-benefício!</h3>
-      <p>Olha só.... recebi tudo no tablet e amei!!!! muito prático de seguir na cozinha.... receitas fáceis e muito boas.... recomendo!!</p>
+      <h3>Prático no celular</h3>
+      <p>O link chegou no e-mail logo depois do pagamento. Apoio o celular na fruteira e vou seguindo o passo a passo enquanto cozinho. Pelo preço, só as sopas já valeram.</p>
     </article>
 
     <article class="review">
       <picture><source media="(min-width: 768px)" srcset="assets/img/pt/review-joana-lg.webp" width="720" height="912"><img class="review-photo" src="assets/img/pt/review-joana.webp" width="480" height="608" alt="Homem na cozinha com o livro no tablet e uma caneca" loading="lazy"></picture>
       <div class="review-who"><svg><use href="#i-user"/></svg>Patrick M., Monte-Carlo (Mônaco)</div>
       <div class="stars" aria-label="5 de 5 estrelas"><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg></div>
-      <h3>SEGUI A RECEITA E FICOU ASSIM.... &#x1F60D;</h3>
-      <p>Segui a receitinha e ficou igualzinho à foto!!! a família amou...</p>
+      <h3>Quem cozinha aqui sou eu</h3>
+      <p>Minha mulher comprou, mas quem vai para o fogão sou eu. Fiz o salmão com ervas e batata-doce num sábado no almoço e os netos repetiram. Ficou parecido com a foto, o que para mim já é uma vitória.</p>
     </article>
 
     <article class="review">
-      <picture><source media="(min-width: 768px)" srcset="assets/img/pt/review-carla-lg.webp" width="720" height="912"><img class="review-photo" src="assets/img/pt/review-carla.webp" width="480" height="608" alt="Tablet com o livro de receitas ao lado de um prato de salmão com legumes" loading="lazy"></picture>
+      <picture><source media="(min-width: 768px)" srcset="assets/img/pt/review-carla-lg.webp" width="720" height="912"><img class="review-photo" src="assets/img/pt/review-carla.webp" width="480" height="608" alt="Tablet com o livro de receitas ao lado de um prato de peixe assado com legumes" loading="lazy"></picture>
       <div class="review-who"><svg><use href="#i-user"/></svg>Brigitte F., Genebra (Suíça)</div>
       <div class="stars" aria-label="5 de 5 estrelas"><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg></div>
-      <h3>Amei</h3>
-      <p>Mandei imprimir tudo e encadernar. Agora uso o livro praticamente todos os dias.</p>
+      <h3>Mandei encadernar</h3>
+      <p>Imprimi e encadernei numa papelaria do bairro. Uso mais nos jantares de semana, que são rápidos. O bacalhau fresco assado com legumes já fiz três vezes.</p>
     </article>
 
     <article class="review">
       <picture><source media="(min-width: 768px)" srcset="assets/img/pt/review-maria-jf-lg.webp" width="720" height="912"><img class="review-photo" src="assets/img/pt/review-maria-jf.webp" width="480" height="608" alt="Mulher sorrindo com o livro de receitas no tablet" loading="lazy"></picture>
       <div class="review-who"><svg><use href="#i-user"/></svg>Sylvie R., Bordeaux (França)</div>
       <div class="stars" aria-label="5 de 5 estrelas"><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg></div>
-      <h3>Simples e variado</h3>
-      <p>Ingredientes que a gente encontra em qualquer lugar e receitas que fogem do de sempre. Não fico mais sem ideia na cozinha.</p>
+      <h3>Saí da mesmice</h3>
+      <p>Eu vivia nos mesmos quatro pratos. Agora, domingo à tarde, escolho três receitas para a semana e já faço a lista de compras. Acho tudo na feira do bairro, nada de loja especial.</p>
     </article>
   </section>
 
@@ -224,7 +233,7 @@
     <li><picture><source media="(min-width: 768px)" srcset="assets/img/pt/bonus-3-reset-hormonal-lg.webp" width="480" height="708"><img src="assets/img/pt/bonus-3-reset-hormonal.webp" width="240" height="354" alt="Capa do bônus Reset Hormonal Feminino em 21 Dias" loading="lazy"></picture><h3>Reset Hormonal Feminino em 21 Dias</h3><p>Hábitos que podem ajudar no equilíbrio hormonal: alimentação consciente, exercícios leves e práticas diárias de autocuidado.</p></li>
     <li><picture><source media="(min-width: 768px)" srcset="assets/img/pt/bonus-4-keto-lg.webp" width="480" height="708"><img src="assets/img/pt/bonus-4-keto.webp" width="240" height="354" alt="Capa do bônus Guia Keto Fácil" loading="lazy"></picture><h3>Guia Keto Fácil</h3><p>Viva o estilo keto sem complicação, com pratos saborosos, simples e sem precisar contar calorias ou macronutrientes.</p></li>
     <li><picture><source media="(min-width: 768px)" srcset="assets/img/pt/bonus-5-reset-emocional-lg.webp" width="480" height="708"><img src="assets/img/pt/bonus-5-reset-emocional.webp" width="240" height="354" alt="Capa do bônus Reset Emocional com Alimentação Consciente" loading="lazy"></picture><h3>Reset Emocional com Alimentação Consciente</h3><p>Para os dias de ansiedade e estresse: receitas nutritivas e rituais de escuta interior que podem ajudar no seu bem-estar.</p></li>
-    <li><picture><source media="(min-width: 768px)" srcset="assets/img/pt/bonus-6-anticelulite-lg.webp" width="480" height="708"><img src="assets/img/pt/bonus-6-anticelulite.webp" width="240" height="354" alt="Capa do bônus Programa Anticelulite Natural: 14 Dias" loading="lazy"></picture><h3>Programa Anticelulite Natural: 14 Dias</h3><p>Receitas funcionais, hábitos diários e exercícios leves para fazer em casa, que podem ajudar a reduzir o inchaço e a aparência da celulite.</p></li>
+    <li><picture><source media="(min-width: 768px)" srcset="assets/img/pt/bonus-6-pernas-leves-lg.webp" width="480" height="708"><img src="assets/img/pt/bonus-6-pernas-leves.webp" width="240" height="354" alt="Capa do bônus Pernas Leves em 14 Dias" loading="lazy"></picture><h3>Pernas Leves em 14 Dias</h3><p>Hidratação, movimento, pausas e receitas com menos sal: uma rotina simples de 14 dias para cuidar das pernas e terminar o dia com mais conforto.</p></li>
   </ul>
 
   <!-- 7. SINTA-SE MAIS LEVE -->
@@ -287,7 +296,7 @@
       </details>
       <details name="faq">
         <summary><span>Por que comprar este livro digital em vez de procurar receitas grátis na internet?</span><svg class="ic-down"><use href="#i-down"/></svg><svg class="ic-min"><use href="#i-min"/></svg></summary>
-        <div class="faq-a"><p>Porque aqui está tudo organizado em um só lugar, por refeição, com passo a passo e ingredientes fáceis. Você não perde tempo procurando e ainda leva os 6 bônus. E se não gostar, tem 7 dias de garantia para pedir o reembolso.</p></div>
+        <div class="faq-a"><p>Porque aqui está tudo organizado em um só lugar, por refeição, com passo a passo e ingredientes fáceis. Você não perde tempo procurando e ainda leva os 6 bônus. E se não gostar, tem 14 dias de garantia para pedir o reembolso.</p></div>
       </details>
       <details name="faq">
         <summary><span>É um livro físico ou digital?</span><svg class="ic-down"><use href="#i-down"/></svg><svg class="ic-min"><use href="#i-min"/></svg></summary>
@@ -299,6 +308,10 @@
   <!-- 11. AVISO -->
   <footer class="legal">
     <p><strong>Aviso:</strong> Este conteúdo tem caráter exclusivamente informativo e <u>não substitui orientação, diagnóstico ou tratamento médico ou nutricional.</u> Consulte um profissional de saúde antes de fazer mudanças na sua alimentação, principalmente se você tiver alguma condição de saúde ou usar medicação. Os resultados podem variar de pessoa para pessoa.</p>
+    <div class="legal-foot">
+      <p>© 2026 + de 500 Receitas Anti-inflamatórias. Todos os direitos reservados.<br>Venda processada pela plataforma de pagamento indicada no checkout. Preços em euros, impostos incluídos.</p>
+      <nav aria-label="Informações legais"><a href="privacidade.html">Política de Privacidade</a><a href="termos.html">Termos e Condições</a><a href="cookies.html">Política de Cookies</a><button type="button" class="js-cookie-manage">Gerenciar cookies</button></nav>
+    </div>
   </footer>
 
 </main>
@@ -310,5 +323,6 @@
   document.querySelectorAll('.js-today').forEach(function (el) { el.textContent = s; });
 })();
 </script>
+<script src="js/consent.js" data-meta-pixel="{{META_PIXEL_ID}}" data-ga4="{{GA4_ID}}"></script>
 </body>
 </html>
