@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Preview copy FR | + de 500 recettes anti-inflammatoires</title>
+<style>
+  :root { --teal:#01725F; --teal-dk:#1C4C44; --cream:#FAF8F0; --yellow:#FCFBCE; --red:#8B0A14; --green:#038103; --olive:#C9BE77; --ink:#22201b; }
+  * { box-sizing:border-box; }
+  body { margin:0; font-family: "Montserrat", "Segoe UI", Arial, sans-serif; color:var(--ink); background:#e9e6dc; line-height:1.55; }
+  .meta { background:#222; color:#ddd; font-size:13px; padding:10px 16px; position:sticky; top:0; z-index:5; }
+  .meta a { color:#FCFBCE; margin-right:14px; text-decoration:none; }
+  .page { max-width:460px; margin:24px auto; background:var(--cream); box-shadow:0 2px 18px rgba(0,0,0,.12); }
+  .wide { max-width:980px; margin:24px auto; background:#fff; padding:24px 28px; box-shadow:0 2px 18px rgba(0,0,0,.12); }
+  .label { display:block; font:600 11px/1 Arial, sans-serif; letter-spacing:.04em; color:#8a8577; background:#f1eee4; padding:6px 10px; text-transform:uppercase; }
+  section { padding:26px 22px; }
+  .teal { background:var(--teal); color:#fff; }
+  h1, h2.serif, h3.serif { font-family: Georgia, "Fraunces", serif; font-weight:700; margin:0 0 10px; }
+  h1 { font-size:32px; line-height:1.1; }
+  .pill-title { display:inline-block; background:var(--yellow); color:var(--teal); padding:8px 16px; border-radius:999px; font-family:Georgia, serif; font-weight:700; font-size:20px; }
+  .panel { background:rgba(255,255,255,.18); border-radius:10px; padding:14px 16px; }
+  ul.check { list-style:none; padding:0; margin:8px 0 0; }
+  ul.check li { padding:4px 0 4px 26px; position:relative; }
+  ul.check li::before { content:"\2713"; position:absolute; left:0; color:#d9ec6c; font-weight:700; }
+  .tag { display:inline-block; background:#fff; color:var(--ink); font-size:12px; font-weight:600; padding:3px 8px; border-radius:4px; margin-top:10px; }
+  .box li::before { content:"\2611"; color:#fff; }
+  .pills div { background:var(--yellow); color:var(--ink); border-radius:999px; padding:9px 14px 9px 36px; margin:8px 0; position:relative; font-size:14px; }
+  .pills div::before { content:"\2713"; position:absolute; left:12px; top:8px; width:18px; height:18px; border-radius:50%; background:#8DB63C; color:#fff; font-size:11px; text-align:center; line-height:18px; }
+  .cat { margin:18px 0; }
+  .cat h3 { font-family:Georgia, serif; font-size:21px; margin:0 0 4px; }
+  .cat p { font-family:Georgia, serif; font-size:14px; margin:0; }
+  .sign { font-family:"Segoe Script", "Brush Script MT", cursive; font-size:18px; color:var(--yellow); margin-top:6px; }
+  .review { background:#fff; border-radius:10px; padding:14px; margin:12px 0; box-shadow:0 1px 4px rgba(0,0,0,.06); }
+  .review .who { font-size:13px; color:#555; }
+  .stars { color:#E8A93A; letter-spacing:2px; }
+  .review b { display:block; margin:2px 0 4px; }
+  .review p { margin:0; font-size:14px; }
+  .note { font-size:12px; color:#8a6d1d; background:#fff6d6; border-left:3px solid #e0b93a; padding:6px 10px; margin:10px 0; }
+  .offer { text-align:center; }
+  .live { font-size:13px; }
+  .live::before { content:""; display:inline-block; width:8px; height:8px; border-radius:50%; background:#d11; margin-right:6px; }
+  .offer h2 { color:var(--teal-dk); font-size:20px; line-height:1.3; }
+  .mock { border:1px solid #ccc; background:#f3f1ea; color:#999; padding:30px 10px; margin:14px 0; font-size:13px; }
+  .red { color:var(--red); font-weight:800; text-transform:uppercase; }
+  .red.big { font-size:24px; line-height:1.15; }
+  .strike { text-decoration:line-through; color:#444; }
+  .price { color:var(--green); font-weight:900; }
+  .price .n { font-size:60px; line-height:1; }
+  .price .c { font-size:22px; vertical-align:top; }
+  .btn { display:inline-block; background:linear-gradient(#159F27,#218D33); color:#fff; font-weight:800; text-transform:uppercase; padding:14px 26px; border-radius:999px; box-shadow:0 4px 14px rgba(33,141,51,.35); text-decoration:none; }
+  .bonus-head { background:var(--yellow); color:var(--teal); text-align:center; padding:14px; }
+  .bgrid { display:grid; grid-template-columns:1fr 1fr; gap:14px; }
+  .bgrid div { font-size:13px; }
+  .bgrid b { display:block; font-size:14px; margin-bottom:3px; }
+  .leve { background:var(--olive); color:#fff; }
+  .leve h2 { text-transform:uppercase; font-size:20px; }
+  .hand { font-family:"Segoe Script", cursive; color:#5a3e1b; }
+  .recap { background:#5c6b58; }
+  .recap h2 { color:#fff; }
+  .recap div { background:var(--cream); border-radius:12px; padding:10px 14px; margin:10px 0; font-size:14px; }
+  details { background:#f6f2e4; border:1px solid #ddd6c3; border-radius:8px; margin:8px 0; padding:10px 12px; }
+  summary { font-weight:700; cursor:pointer; }
+  details p { font-size:14px; margin:8px 0 0; }
+  .small { font-size:11px; color:#666; }
+  footer.legal { font-family:Arial, sans-serif; font-size:12px; text-align:center; padding:20px 22px 30px; }
+  table { width:100%; border-collapse:collapse; font-size:13px; margin:8px 0 22px; }
+  th, td { border:1px solid #e1ddd0; padding:6px 8px; text-align:left; vertical-align:top; }
+  th { background:#f4f1e6; }
+  .wide h2 { color:var(--teal); border-bottom:2px solid var(--yellow); padding-bottom:4px; }
+  .wide ol li { margin:3px 0; }
+</style>
+</head>
+<body>
+
+<div class="meta">
+  <a href="#lp">Copy LP</a><a href="#bonus">Bonus (sumários)</a><a href="#ebook">Ebook (índice)</a>
+  Vouvoiement | Persona: Hélène Moreau | Riscos: riscos-compliance.md
+</div>
+
+<div class="page" id="lp">
+
+<span class="label">S01. Hero</span>
+<section class="teal">
+  <h1>+ de 500 recettes anti-inflammatoires</h1>
+  <p><b>Vous souffrez de ballonnements, de troubles hormonaux, d'une maladie auto-immune, de diabète ou de surpoids ?</b></p>
+  <p>Des recettes pensées pour vous aider à mieux manger au quotidien, en complément de votre suivi médical, si vous vivez avec :</p>
+  <div class="panel">
+    <ul class="check">
+      <li>Arthrite et douleurs articulaires</li>
+      <li>Syndrome des ovaires polykystiques (SOPK)</li>
+      <li>Troubles cardiovasculaires</li>
+      <li>Endométriose</li>
+      <li>Diabète de type 2 et résistance à l'insuline</li>
+      <li>Troubles digestifs</li>
+      <li>Difficulté à perdre du poids</li>
+      <li>Ménopause</li>
+      <li>Thyroïdite de Hashimoto</li>
+    </ul>
+  </div>
+  <span class="tag">Hélène Moreau</span>
+</section>
+
+<span class="label">S02. Para ti se...</span>
+<section class="teal">
+  <div style="background:var(--yellow);color:var(--teal);font-family:Georgia,serif;font-weight:700;font-size:20px;padding:10px 14px;border-radius:6px;">Ces recettes sont faites pour vous si…</div>
+  <ul class="check box">
+    <li>Vous voulez une alimentation qui peut aider à réduire l'inflammation et l'inconfort, <b>comme les ballonnements, les douleurs articulaires ou la fatigue persistante.</b></li>
+    <li>Vous cherchez une alimentation plus naturelle, anti-inflammatoire et équilibrée, <b>qui nourrit le corps sans excès.</b></li>
+    <li>Vous traversez une période hormonale délicate, comme le <b>SOPK, l'endométriose ou la ménopause</b>, et vous voulez soutenir votre confort au quotidien grâce à l'alimentation.</li>
+    <li>Vous voulez <b>mieux équilibrer votre alimentation avec un diabète de type 2</b> et soutenir votre sensibilité à l'insuline, en accord avec votre médecin.</li>
+    <li>Vous voulez perdre du poids sans avoir faim et <b>calmer les envies de sucré et de féculents.</b></li>
+  </ul>
+</section>
+
+<span class="label">S03. Descobre como... + 5 pills</span>
+<section class="teal">
+  <p style="font-weight:600;font-size:17px;">Découvrez comment une <b>alimentation plus équilibrée</b> peut vous aider à réduire l'inconfort, à retrouver de la légèreté et à gagner en énergie au quotidien…</p>
+  <p>sans renoncer au plaisir de manger des plats savoureux et nourrissants…</p>
+  <div class="pills">
+    <div>Vous voulez manger équilibré <b>sans passer des heures en cuisine.</b></div>
+    <div>Des recettes gourmandes sans sucre ajouté, sans gluten, sans farine ou sans lactose : <b>à vous de choisir.</b></div>
+    <div>Vous voulez <b>réduire le sucre</b> et les produits ultra-transformés.</div>
+    <div>Vous aimeriez <b>plus de variété</b> dans vos repas.</div>
+    <div>Manger sain, <b>sans prise de tête.</b></div>
+  </div>
+</section>
+
+<span class="label">S04. O que vais encontrar (5 categorias)</span>
+<section class="teal">
+  <div style="text-align:center"><span class="pill-title">Qu'allez-vous trouver dans ces recettes ?</span></div>
+  <div class="cat"><h3>+ 80 petits-déjeuners healthy</h3><p>Porridge aux pommes et à la cannelle, yaourt aux fruits rouges, tartines de pain aux graines, pancakes à la banane, œufs brouillés aux épinards, smoothies maison et d'autres idées nourrissantes, simples et pleines de saveur pour bien commencer la journée.</p></div>
+  <div class="cat"><h3>+ 120 déjeuners sains</h3><p>Des recettes équilibrées et savoureuses comme le cabillaud aux légumes, les salades méditerranéennes, la soupe de légumes, le poulet rôti aux herbes, les légumes au four, les plats de poisson, le quinoa aux légumes, le riz complet et bien d'autres idées pratiques pour votre quotidien.</p></div>
+  <div class="cat"><h3>+ 80 encas et goûters</h3><p>Des options pratiques et gourmandes comme les muffins aux légumes, les biscuits à l'avoine et aux amandes, les chips de chou kale, le houmous maison, les tartines healthy, les pains sans gluten, les galettes de sarrasin, le fromage frais aux herbes et bien d'autres, pour calmer une petite faim sans sortir de votre équilibre alimentaire.</p><div class="sign">La vraie cuisine, pour mieux vivre</div></div>
+  <div class="cat"><h3>+ 140 dîners sains</h3><p>Des recettes pratiques et savoureuses comme le cabillaud au four et ses légumes, le saumon aux herbes et patate douce, le poulet rôti au romarin, les poêlées de légumes, les soupes réconfortantes, les œufs aux asperges, le tian provençal, les pâtes sans gluten, les burgers de lentilles, les plats végétariens et bien plus. Des dîners nourrissants, équilibrés et pleins de saveur, pour toute la famille.</p><div class="sign">Saveurs de France</div></div>
+  <div class="cat"><h3>+ 80 desserts</h3><p>Des recettes gourmandes et plus saines comme le riz au lait sans sucre ajouté, la mousse au chocolat à l'avocat, les gâteaux aux amandes, le clafoutis allégé, les puddings de chia, les tartes aux fruits, les biscuits complets, les glaces maison, les compotes nature, le crumble aux pommes, les fruits rôtis à la cannelle et bien d'autres desserts à savourer sans culpabiliser.</p></div>
+</section>
+
+<span class="label">S05. Avaliações (8, sem botão)</span>
+<section>
+  <div class="note">Depoimentos ilustrativos. Substituir por avaliações reais antes de publicar (risco R5).</div>
+  <div class="review"><div class="who">Nathalie B., Nantes</div><div class="stars">★★★★★</div><b>Recommandé à 100 % !</b><p>J'adore ces recettes ! Je les ai toutes imprimées pour les avoir sous la main en cuisine. Simples, savoureuses, je m'en sers tout le temps. Je recommande vivement !</p></div>
+  <div class="review"><div class="small">*Support imprimé par une cliente</div><div class="who">Isabelle L., Lyon</div><div class="stars">★★★★★</div><b>Exceptionnel !</b><p>J'avais peur de ne pas y arriver parce que tout est numérique, mais ce n'est pas compliqué du tout. Mon petit-fils m'a montré une fois et maintenant j'ouvre les recettes toute seule quand je cuisine. Merci 🙏</p></div>
+  <div class="review"><div class="who">Sylvie R., Bordeaux</div><div class="stars">★★★★★</div><b>Ça vaut vraiment le coup !</b><p>il fallait absolument que je partage ça avec vous !!! j'ai imprimé toutes les recettes et maintenant mon petit livre ne quitte plus la cuisine.... les recettes sont un délice....</p></div>
+  <div class="review"><div class="who">Marie-José A., Toulouse</div><div class="stars">★★★★★</div><b>À découvrir !</b><p>finalement c'était tout simple... maintenant j'ouvre les recettes toute seule et je choisis selon mes envies</p></div>
+  <div class="review"><div class="who">Martine M., Lille</div><div class="stars">★★★★★</div><b>Excellent rapport qualité-prix !</b><p>Regardez-moi ça.... j'ai tout reçu sur ma tablette et j'adore !!!! tellement pratique à suivre en cuisine.... des recettes faciles et très bonnes.... je recommande !!</p></div>
+  <div class="review"><div class="who">Julie L., Rennes</div><div class="stars">★★★★★</div><b>J'AI SUIVI LA RECETTE ET VOILÀ LE RÉSULTAT.... 😍</b><p>J'ai suivi la recette et c'était exactement comme sur la photo !!! toute la famille a adoré...</p></div>
+  <div class="review"><div class="who">Christine R., Marseille</div><div class="stars">★★★★★</div><b>J'adore</b><p>J'ai tout fait imprimer et relier. Maintenant je me sers du livre presque tous les jours.</p></div>
+  <div class="review"><div class="who">Marie-Jeanne F., Strasbourg</div><div class="stars">★★★★★</div><b>Simple et varié</b><p>Des produits qu'on trouve partout et des recettes qui changent du quotidien. Je ne tourne plus en rond en cuisine.</p></div>
+</section>
+
+<span class="label">S06. Oferta 1 (1º botão)</span>
+<section class="offer">
+  <div class="live">47 personnes consultent cette offre en ce moment</div>
+  <h2>Ne laissez pas passer cette occasion ! Des recettes <u>françaises</u> sans sucre ajouté, sans farine et sans gluten.</h2>
+  <p>Aujourd'hui seulement, profitez de <b>65 % DE RÉDUCTION</b>, soit un <b>paiement unique</b> de 19,99 € et un <b>accès immédiat</b>, avec toutes les mises à jour que nous publions régulièrement.</p>
+  <div class="mock">[mockup FR: livre, tablette, téléphone + 6 bonus + Hélène Moreau]</div>
+  <div class="red big">Réduction à durée<br>limitée</div>
+  <p>Prix normal : <span class="strike">57,95 €</span></p>
+  <div class="red">Offre valable aujourd'hui seulement,<br><u>[JJ/MM/AAAA]</u></div>
+  <div class="price"><span class="n">19</span><span class="c">,99 €</span></div>
+  <p><a class="btn" href="#">&#128722; Oui, je veux les 500 recettes</a></p>
+</section>
+
+<span class="label">S07. 6 bônus</span>
+<div class="bonus-head">Avec votre <b>achat aujourd'hui</b>, recevez <b>6 bonus exclusifs :</b></div>
+<section class="teal">
+  <div class="bgrid">
+    <div><b>Guide du jeûne intermittent pour débutants</b>Découvrez comment pratiquer le jeûne intermittent sans stress, en douceur, et prendre soin de votre digestion au naturel.</div>
+    <div><b>Défi détox 31 jours &amp; recettes saines</b>Un mois de recettes anti-inflammatoires pour faire le plein d'énergie et vous sentir plus légère, jour après jour.</div>
+    <div><b>Bien-être hormonal au féminin en 21 jours</b>Alimentation consciente, exercices doux et petits rituels quotidiens pour accompagner votre équilibre hormonal.</div>
+    <div><b>Guide keto facile</b>Adoptez l'alimentation cétogène sans prise de tête, avec des plats savoureux et simples, sans compter les calories ni les macros.</div>
+    <div><b>Reset émotionnel et alimentation consciente</b>Des recettes nourrissantes et des rituels d'écoute de soi pour mieux gérer le stress du quotidien et prendre soin de votre bien-être.</div>
+    <div><b>Programme anticellulite naturel en 14 jours</b>Des recettes, des habitudes simples et des exercices doux à faire chez vous pour aider à réduire la sensation de gonflement et l'aspect peau d'orange.</div>
+  </div>
+</section>
+
+<span class="label">S08. Imagem "Sente-te leve"</span>
+<section class="leve">
+  <h2>Sentez-vous légère, pleine d'énergie et sans inconfort : c'est possible !</h2>
+  <p class="hand">Plus de 6 000 personnes ont choisi une façon de manger qui fait du bien…</p>
+  <div class="note">Número 6 000: [A CONFIRMAR]</div>
+  <p><b>TÉLÉCHARGEZ-LE DÈS AUJOURD'HUI ET CHANGEZ VOTRE QUOTIDIEN</b></p>
+</section>
+
+<span class="label">S09. Recapitulando (5 cartões)</span>
+<section class="recap">
+  <h2 class="serif">En résumé, voici ce que vous recevez…</h2>
+  <div><b>Plus de 500 recettes anti-inflammatoires</b> avec des ingrédients simples, que l'on trouve dans n'importe quel supermarché.</div>
+  <div><b>Un recueil de recettes numérique</b>, prêt à consulter sur un espace membre en ligne réservé aux clientes.</div>
+  <div><b>Des recettes détaillées</b> et simples, expliquées étape par étape.</div>
+  <div><b>Envoi immédiat</b> par e-mail du lien d'accès à votre espace membre.</div>
+  <div><b>Des mises à jour régulières avec de nouvelles recettes</b>, sans frais supplémentaires.</div>
+</section>
+
+<span class="label">S10. Oferta 2 (repetição exata de S06, 2º botão)</span>
+<section class="offer">
+  <div class="live">47 personnes consultent cette offre en ce moment</div>
+  <h2>Ne laissez pas passer cette occasion ! Des recettes <u>françaises</u> sans sucre ajouté, sans farine et sans gluten.</h2>
+  <p>Aujourd'hui seulement, profitez de <b>65 % DE RÉDUCTION</b>, soit un <b>paiement unique</b> de 19,99 € et un <b>accès immédiat</b>, avec toutes les mises à jour que nous publions régulièrement.</p>
+  <div class="mock">[mockup FR]</div>
+  <div class="red big">Réduction à durée<br>limitée</div>
+  <p>Prix normal : <span class="strike">57,95 €</span></p>
+  <div class="red">Offre valable aujourd'hui seulement,<br><u>[JJ/MM/AAAA]</u></div>
+  <div class="price"><span class="n">19</span><span class="c">,99 €</span></div>
+  <p><a class="btn" href="#">&#128722; Oui, je veux les 500 recettes</a></p>
+</section>
+
+<span class="label">S11. FAQ (6)</span>
+<section>
+  <h2 style="font-size:22px;">Des questions ?<br>Nous vous répondons ici.</h2>
+  <details open><summary>Ces recettes peuvent-elles vraiment aider en cas d'inflammation, de brûlures d'estomac ou de digestion lente ?</summary><p>Ces recettes ne soignent aucune maladie et ne remplacent pas un suivi médical. Elles ont été pensées pour limiter le sucre ajouté, les farines raffinées et les produits ultra-transformés, et pour mettre l'accent sur les légumes, les fibres et les bonnes graisses. Intégrées à une alimentation variée, elles peuvent contribuer à votre confort digestif, à votre énergie et à votre bien-être général.*</p><p class="small">*Les résultats varient d'une personne à l'autre et ne sont pas garantis.</p></details>
+  <details><summary>Vais-je trouver des ingrédients difficiles à dénicher ou chers ?</summary><p>Non. Les recettes utilisent des ingrédients simples, que l'on trouve dans n'importe quel supermarché en France : légumes et fruits de saison, œufs, poisson, volaille, légumineuses, flocons d'avoine, huile d'olive, herbes et épices.</p></details>
+  <details><summary>Est-ce un régime ? Vais-je avoir faim ?</summary><p>Non, ce n'est pas un régime restrictif. Ce sont des recettes complètes, avec des légumes, des protéines et de bonnes graisses, pour manger à votre faim. Vous choisissez les recettes qui vous font envie, à votre rythme.</p></details>
+  <details><summary>Est-ce adapté aux personnes diabétiques ou intolérantes au gluten ?</summary><p>Le recueil propose des recettes sans sucre ajouté, sans gluten, sans farine ou sans lactose : vous choisissez celles qui correspondent à vos besoins. Si vous êtes diabétique, si vous suivez un traitement ou si vous avez une maladie cœliaque, demandez l'avis de votre médecin ou de votre diététicien(ne) avant de modifier votre alimentation, et vérifiez toujours les étiquettes.</p></details>
+  <details><summary>Pourquoi acheter ce livre numérique plutôt que chercher des recettes gratuites sur Internet ?</summary><p>Vous trouverez des recettes isolées gratuitement, mais il faut du temps pour les trier. Ici, plus de 500 recettes sont réunies et classées par repas, avec des explications pas à pas et des ingrédients faciles à trouver. Vous ouvrez, vous choisissez, vous cuisinez.</p></details>
+  <details><summary>S'agit-il d'un livre papier ou numérique ?</summary><p>C'est un livre numérique (PDF). Après l'achat, vous recevez par e-mail le lien d'accès à votre espace membre, où vous pouvez consulter les recettes sur téléphone, tablette ou ordinateur, et les imprimer si vous préférez le papier. Aucun livre n'est envoyé par la poste.</p></details>
+  <div class="note">Garantia não citada na referência: [A CONFIRMAR].</div>
+</section>
+
+<span class="label">S12. Aviso + Nota</span>
+<footer class="legal">
+  <p><b>Avertissement :</b> Ce contenu est fourni à titre informatif uniquement et <u>ne remplace pas un avis, un diagnostic ou un traitement médical ou nutritionnel.</u> Consultez un professionnel de santé avant de modifier votre alimentation, en particulier si vous avez un problème de santé ou si vous prenez un traitement. Les résultats peuvent varier d'une personne à l'autre.</p>
+  <p><b>Note :</b> Hélène Moreau est un personnage numérique créé pour représenter la marque et transmettre les contenus de ce projet.</p>
+</footer>
+
+</div>
+
+<div class="wide" id="bonus">
+  <h2>Bonus: conteúdo de cada PDF</h2>
+
+  <h3>B1. Guide du jeûne intermittent pour débutants</h3>
+  <ol>
+    <li>Le jeûne intermittent, c'est quoi ? Les formats 12/12, 14/10 et 16/8 expliqués simplement.</li>
+    <li>Avant de commencer : qui doit demander l'avis de son médecin (diabète sous traitement, grossesse ou allaitement, troubles du comportement alimentaire, prise de médicaments, moins de 18 ans).</li>
+    <li>Choisir sa fenêtre de repas selon son rythme (travail, famille, sommeil).</li>
+    <li>Programme progressif sur 4 semaines : de 12 h à 14 h, puis 16 h si vous le souhaitez.</li>
+    <li>Que boire pendant le jeûne : eau, tisanes, thé et café sans sucre.</li>
+    <li>Rompre le jeûne : 10 idées de premiers repas tirées du recueil.</li>
+    <li>Les premiers jours : gérer la faim, la fatigue et les envies de sucré.</li>
+    <li>Les erreurs fréquentes : compenser au repas suivant, manquer de protéines, oublier de boire.</li>
+    <li>Tableau de suivi hebdomadaire à imprimer.</li>
+    <li>Quand arrêter et consulter : malaise, vertiges, fatigue inhabituelle.</li>
+  </ol>
+
+  <h3>B2. Défi détox 31 jours &amp; recettes saines</h3>
+  <ol>
+    <li>Le principe du défi : 31 jours, une recette et une petite action par jour.</li>
+    <li>Ce que « détox » veut dire ici : plus de légumes, d'eau et de fibres, moins de sucre et d'ultra-transformés. Votre foie et vos reins font le travail ; l'alimentation les accompagne.</li>
+    <li>Quatre listes de courses, une par semaine.</li>
+    <li>Menus jour par jour (petit-déjeuner, déjeuner, dîner) pour les semaines 1 à 4, plus 3 jours de clôture.</li>
+    <li>Le batch cooking du dimanche : préparer la semaine en 1 h 30.</li>
+    <li>Hydratation : eaux aromatisées et tisanes maison.</li>
+    <li>Tableau de suivi à imprimer : énergie, sommeil, digestion.</li>
+    <li>Après les 31 jours : garder les bonnes habitudes sans pression.</li>
+  </ol>
+
+  <h3>B3. Bien-être hormonal au féminin en 21 jours</h3>
+  <ol>
+    <li>Hormones et alimentation : les bases, sans jargon.</li>
+    <li>Les grandes étapes de la vie de femme : cycle, SOPK, endométriose, périménopause, ménopause. Ce que l'alimentation peut faire, et ce qu'elle ne peut pas faire.</li>
+    <li>Les aliments à privilégier (poissons gras, légumineuses, légumes crucifères, graines de lin, noix) et ceux à limiter.</li>
+    <li>Le plan de 21 jours en 3 étapes de 7 jours, avec menus et liste de courses.</li>
+    <li>Séances douces de 15 minutes : marche, étirements, yoga doux.</li>
+    <li>Sommeil et stress : une routine du soir en 5 gestes.</li>
+    <li>Journal des symptômes à imprimer, à montrer à votre médecin ou gynécologue.</li>
+    <li>Quand consulter sans attendre.</li>
+  </ol>
+
+  <h3>B4. Guide keto facile</h3>
+  <ol>
+    <li>Le keto en clair : le principe, pour qui, et pour qui ce n'est pas indiqué.</li>
+    <li>Avis médical obligatoire avant de commencer si : diabète traité par insuline ou autres médicaments, maladie rénale, grossesse ou allaitement, antécédents de troubles alimentaires.</li>
+    <li>La méthode de l'assiette : des repères visuels, sans calculatrice.</li>
+    <li>Liste d'aliments : oui, avec modération, à éviter.</li>
+    <li>Faire ses courses keto en supermarché : rayons utiles et lecture des étiquettes.</li>
+    <li>Menu type sur 7 jours.</li>
+    <li>20 recettes keto issues ou adaptées du recueil.</li>
+    <li>Les premiers jours : fatigue, maux de tête, crampes ; bien boire et ne pas oublier le sel.</li>
+    <li>Sortir du keto en douceur.</li>
+  </ol>
+
+  <h3>B5. Reset émotionnel et alimentation consciente</h3>
+  <ol>
+    <li>Faim physique ou faim émotionnelle : apprendre à les reconnaître.</li>
+    <li>Assiette, intestin et humeur : ce que l'on sait aujourd'hui, sans promesse.</li>
+    <li>Manger en pleine conscience : l'exercice des 5 sens.</li>
+    <li>7 rituels de 5 minutes : respiration, écriture, pause tisane, marche.</li>
+    <li>Recettes réconfort qui rassasient : soupes, bols chauds, desserts doux.</li>
+    <li>Les fringales du soir : comprendre et anticiper.</li>
+    <li>Journal alimentaire et émotionnel à imprimer.</li>
+    <li>Quand demander de l'aide : stress ou anxiété qui durent, troubles alimentaires. Parler à son médecin ou à un psychologue.</li>
+  </ol>
+
+  <h3>B6. Programme anticellulite naturel en 14 jours</h3>
+  <ol>
+    <li>La cellulite : ce que c'est et pourquoi elle touche presque toutes les femmes. Résultats variables selon chacune.</li>
+    <li>Alimentation : moins de sel, plus d'eau, de fibres et d'aliments riches en potassium.</li>
+    <li>Plan de 14 jours : menus et liste de courses.</li>
+    <li>Routine de 15 minutes pour le bas du corps, sans matériel.</li>
+    <li>Automassage et brossage à sec : gestes simples.</li>
+    <li>Habitudes « jambes légères » : marche, jambes surélevées, douche fraîche sur les jambes.</li>
+    <li>Tableau de suivi à imprimer.</li>
+    <li>Après les 14 jours : garder le rythme.</li>
+    <li>Précautions : varices, phlébite, grossesse ou douleur aux jambes, demander l'avis de votre médecin avant les exercices et l'automassage.</li>
+  </ol>
+</div>
+
+<div class="wide" id="ebook">
+  <h2>Ebook: sommaire</h2>
+  <table>
+    <tr><th>Parte</th><th>Titre</th><th>Recettes</th></tr>
+    <tr><td>Intro [sugestão]</td><td>Le mot d'Hélène</td><td></td></tr>
+    <tr><td>Intro [sugestão]</td><td>Comment utiliser ce recueil (pictogrammes, portions, conversions)</td><td></td></tr>
+    <tr><td>Intro [sugestão]</td><td>Le placard anti-inflammatoire : la liste de courses de base</td><td></td></tr>
+    <tr><td>C1</td><td>Petits-déjeuners healthy</td><td>+ 80</td></tr>
+    <tr><td>C2</td><td>Déjeuners sains</td><td>+ 120</td></tr>
+    <tr><td>C3</td><td>Encas et goûters</td><td>+ 80</td></tr>
+    <tr><td>C4</td><td>Dîners sains</td><td>+ 140</td></tr>
+    <tr><td>C5</td><td>Desserts</td><td>+ 80</td></tr>
+    <tr><td>Fim [sugestão]</td><td>Index des recettes par pictogramme (SG / SL / SSA)</td><td></td></tr>
+    <tr><td>Fim</td><td>Avertissement</td><td></td></tr>
+    <tr><th></th><th>Total</th><th>500</th></tr>
+  </table>
+  <p class="small">SG sans gluten (vérifier les étiquettes ; avoine « certifiée sans gluten ») | SL sans lactose | SSA sans sucre, sirop ni miel ajoutés (douceur des fruits). Amostra completa com ingredientes em g/ml: ebook-fr-indice.md.</p>
+
+  <h3>C1. Petits-déjeuners healthy (amostra 15)</h3>
+  <ol>
+    <li>Porridge pomme-cannelle</li><li>Yaourt grec, fruits rouges et noix</li><li>Tartines de pain aux graines, avocat et œuf mollet</li><li>Pancakes banane-avoine sans farine</li><li>Œufs brouillés aux épinards et à la ciboulette</li><li>Smoothie vert kiwi, épinard et gingembre</li><li>Bol de fromage blanc, poire et graines de courge</li><li>Galette de sarrasin du matin, œuf et épinards</li><li>Pudding de chia au lait de coco et framboises</li><li>Omelette aux champignons de Paris et persil</li><li>Muesli maison noisettes-abricots secs</li><li>Tartine de seigle, chèvre frais et radis</li><li>Petits clafoutis du matin aux myrtilles</li><li>Smoothie bowl banane, cacao et purée d'amande</li><li>Compote tiède pomme-poire et yaourt de brebis</li>
+  </ol>
+  <h3>C2. Déjeuners sains (amostra 15)</h3>
+  <ol>
+    <li>Cabillaud vapeur, fondue de poireaux et citron</li><li>Salade niçoise revisitée</li><li>Velouté de potimarron au curcuma</li><li>Poulet rôti aux herbes de Provence et légumes du soleil</li><li>Salade de lentilles vertes du Puy, échalote et persil</li><li>Taboulé de quinoa à la menthe</li><li>Filet de truite, riz complet et brocolis</li><li>Bowl de pois chiches rôtis, carottes et sauce tahini</li><li>Soupe au pistou légère (sans fromage)</li><li>Papillote de saumon, fenouil et aneth</li><li>Ratatouille et œufs cocotte</li><li>Salade d'endives, poire, noix et roquefort</li><li>Dahl de lentilles corail au lait de coco</li><li>Escalope de dinde à la moutarde à l'ancienne, haricots verts</li><li>Sardines grillées, pommes de terre tièdes à la ciboulette</li>
+  </ol>
+  <h3>C3. Encas et goûters (amostra 15)</h3>
+  <ol>
+    <li>Muffins salés courgette-feta à la farine de pois chiche</li><li>Biscuits avoine-amande à la banane</li><li>Chips de chou kale au paprika fumé</li><li>Houmous maison au cumin</li><li>Tartines sans gluten, tapenade et tomates cerises</li><li>Mini-galettes de sarrasin jambon-champignons</li><li>Faisselle aux herbes et crudités</li><li>Pain au sarrasin et aux graines</li><li>Bouchées dattes, noisettes et cacao</li><li>Rillettes de sardine au fromage frais et citron</li><li>Tzatziki et bâtonnets de carotte</li><li>Pois chiches grillés aux épices</li><li>Cake salé olives et tomates séchées à la farine de riz</li><li>Pomme au four, purée d'amande et cannelle</li><li>Mini-blinis de lentilles, saumon fumé et aneth</li>
+  </ol>
+  <h3>C4. Dîners sains (amostra 15)</h3>
+  <ol>
+    <li>Cabillaud au four et légumes racines rôtis</li><li>Saumon aux herbes et patate douce rôtie</li><li>Poulet rôti au romarin et ail confit</li><li>Poêlée de légumes au sésame</li><li>Soupe poireaux, pommes de terre et carottes</li><li>Asperges vertes, œufs mollets et vinaigrette moutarde</li><li>Tian provençal</li><li>Pâtes sans gluten au pesto de roquette et noix</li><li>Burgers de lentilles et carottes, salade verte</li><li>Curry de pois chiches aux épinards</li><li>Maquereau grillé et fenouil braisé</li><li>Velouté de chou-fleur, muscade et noisettes grillées</li><li>Parmentier de patate douce et lentilles</li><li>Colin en croûte d'herbes, purée de céleri</li><li>Wok de dinde au gingembre et légumes croquants</li>
+  </ol>
+  <h3>C5. Desserts (amostra 15)</h3>
+  <ol>
+    <li>Riz au lait d'amande à la vanille et aux dattes</li><li>Mousse au chocolat à l'avocat</li><li>Moelleux aux amandes sans farine</li><li>Clafoutis aux cerises allégé</li><li>Pudding de chia cacao-noisette</li><li>Tarte fine aux pommes, pâte à l'amande</li><li>Biscuits complets à l'épeautre et aux raisins</li><li>Glace minute banane-fraise</li><li>Compote rhubarbe-fraise</li><li>Crumble aux pommes et flocons d'avoine</li><li>Poires rôties à la cannelle et aux noix</li><li>Flan vanille au lait de coco</li><li>Fondant au chocolat noir et courgette</li><li>Panna cotta au yaourt de brebis, coulis de framboise</li><li>Financiers à la noisette</li>
+  </ol>
+</div>
+
+</body>
+</html>
