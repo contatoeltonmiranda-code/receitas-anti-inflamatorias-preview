@@ -18,7 +18,8 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bree+Serif&family=Caveat:wght@500&family=Cookie&family=DM+Serif+Display&family=Inter:wght@400;600&family=Crimson+Pro:wght@500&family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-<link rel="preload" as="image" href="assets/img/hero-persona.webp" type="image/webp">
+<link rel="preload" as="image" href="assets/img/hero-persona.webp" type="image/webp" media="(max-width: 767px)">
+<link rel="preload" as="image" href="assets/img/hero-persona-lg.webp" type="image/webp" media="(min-width: 768px)">
 <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
@@ -59,8 +60,7 @@
       <li><svg><use href="#i-check-hero"/></svg>Thyroïdite de Hashimoto</li>
     </ul>
     <figure class="hero-photo" style="margin:0">
-      <img src="assets/img/hero-persona.webp" width="276" height="549" alt="Hélène Moreau, auteure des recettes anti-inflammatoires, en tablier et souriante" fetchpriority="high">
-      <figcaption>Hélène Moreau</figcaption>
+      <picture><source media="(min-width: 768px)" srcset="assets/img/hero-persona-lg.webp" width="960" height="1910"><img src="assets/img/hero-persona.webp" width="276" height="549" alt="Hélène Moreau, auteure des recettes anti-inflammatoires, en tablier et souriante" fetchpriority="high"></picture>
     </figure>
   </header>
 
@@ -90,7 +90,7 @@
     <h2 class="find-title"><svg class="spark l"><use href="#i-spark"/></svg>Qu'allez-vous trouver dans ces recettes&nbsp;?<svg class="spark r"><use href="#i-spark"/></svg></h2>
 
     <article class="cat cat--l cat-1">
-      <div class="cat-photo"><img src="assets/img/cat-pequenos-almocos.webp" width="384" height="456" alt="Porridge aux fruits rouges et aux noix, une des recettes anti-inflammatoires du petit-déjeuner" loading="lazy"></div>
+      <div class="cat-photo"><picture><source media="(min-width: 768px)" srcset="assets/img/cat-pequenos-almocos-lg.webp" width="640" height="760"><img src="assets/img/cat-pequenos-almocos.webp" width="384" height="456" alt="Porridge aux fruits rouges et aux noix, une des recettes anti-inflammatoires du petit-déjeuner" loading="lazy"></picture></div>
       <div class="cat-body">
         <h3><small>+</small> 80 petits-déjeuners healthy</h3>
         <p>Porridge aux pommes et à la cannelle, yaourt aux fruits rouges, tartines de pain aux graines, pancakes à la banane, œufs brouillés aux épinards, smoothies maison et d'autres idées nourrissantes, simples et pleines de saveur pour bien commencer la journée.</p>
@@ -98,7 +98,7 @@
     </article>
 
     <article class="cat cat--r cat-2">
-      <div class="cat-photo"><img src="assets/img/cat-almocos.webp" width="384" height="428" alt="Saumon aux haricots verts et tomates cerises, exemple de déjeuner sain" loading="lazy"></div>
+      <div class="cat-photo"><picture><source media="(min-width: 768px)" srcset="assets/img/cat-almocos-lg.webp" width="640" height="713"><img src="assets/img/cat-almocos.webp" width="384" height="428" alt="Saumon aux haricots verts et tomates cerises, exemple de déjeuner sain" loading="lazy"></picture></div>
       <div class="cat-body">
         <h3><small>+</small> 120 déjeuners sains</h3>
         <p>Des recettes équilibrées et savoureuses comme le cabillaud aux légumes, les salades méditerranéennes, la soupe de légumes, le poulet rôti aux herbes, les légumes au four, les plats de poisson, le quinoa aux légumes, le riz complet et bien d'autres idées pratiques pour votre quotidien.</p>
@@ -106,7 +106,7 @@
     </article>
 
     <article class="cat cat--l cat-3">
-      <div class="cat-photo"><img src="assets/img/cat-lanches.webp" width="384" height="412" alt="Muffins aux légumes pour le goûter" loading="lazy"></div>
+      <div class="cat-photo"><picture><source media="(min-width: 768px)" srcset="assets/img/cat-lanches-lg.webp" width="640" height="687"><img src="assets/img/cat-lanches.webp" width="384" height="412" alt="Muffins aux légumes pour le goûter" loading="lazy"></picture></div>
       <div class="cat-body">
         <h3><small>+</small> 80 encas et goûters</h3>
         <p>Des options pratiques et gourmandes comme les muffins aux légumes, les biscuits à l'avoine et aux amandes, les chips de chou kale, le houmous maison, les tartines healthy, les pains sans gluten, les galettes de sarrasin, le fromage frais aux herbes et bien d'autres, pour calmer une petite faim sans sortir de votre équilibre alimentaire.</p>
@@ -116,7 +116,7 @@
     </article>
 
     <article class="cat cat--r cat-4">
-      <div class="cat-photo"><img src="assets/img/cat-jantares.webp" width="384" height="548" alt="Plat de poulet rôti aux légumes pour le dîner" loading="lazy"></div>
+      <div class="cat-photo"><picture><source media="(min-width: 768px)" srcset="assets/img/cat-jantares-lg.webp" width="640" height="913"><img src="assets/img/cat-jantares.webp" width="384" height="548" alt="Plat de poulet rôti aux légumes pour le dîner" loading="lazy"></picture></div>
       <div class="cat-body">
         <h3><small>+</small> 140 dîners sains</h3>
         <p>Des recettes pratiques et savoureuses comme le cabillaud au four et ses légumes, le saumon aux herbes et patate douce, le poulet rôti au romarin, les poêlées de légumes, les soupes réconfortantes, les œufs aux asperges, le tian provençal, les pâtes sans gluten, les burgers de lentilles, les plats végétariens et bien plus. Des dîners nourrissants, équilibrés et pleins de saveur, pour toute la famille.</p>
@@ -127,7 +127,7 @@
     </article>
 
     <article class="cat cat--l cat-5">
-      <div class="cat-photo"><img src="assets/img/cat-doces.webp" width="384" height="336" alt="Tarte au citron, dessert sans sucre ajouté" loading="lazy"></div>
+      <div class="cat-photo"><picture><source media="(min-width: 768px)" srcset="assets/img/cat-doces-lg.webp" width="640" height="560"><img src="assets/img/cat-doces.webp" width="384" height="336" alt="Tarte au citron, dessert sans sucre ajouté" loading="lazy"></picture></div>
       <div class="cat-body">
         <h3><small>+</small> 80 desserts</h3>
         <p>Des recettes gourmandes et plus saines comme le riz au lait sans sucre ajouté, la mousse au chocolat à l'avocat, les gâteaux aux amandes, le clafoutis allégé, les puddings de chia, les tartes aux fruits, les biscuits complets, les glaces maison, les compotes nature, le crumble aux pommes, les fruits rôtis à la cannelle et bien d'autres desserts à savourer sans culpabiliser.</p>
@@ -146,7 +146,7 @@
     </article>
 
     <article class="review review--gap">
-      <img class="review-photo" src="assets/img/fr/review-isabel.webp" width="480" height="608" alt="Main tenant le livre imprimé + de 500 recettes anti-inflammatoires" loading="lazy">
+      <picture><source media="(min-width: 768px)" srcset="assets/img/fr/review-isabel-lg.webp" width="720" height="912"><img class="review-photo" src="assets/img/fr/review-isabel.webp" width="480" height="608" alt="Main tenant le livre imprimé + de 500 recettes anti-inflammatoires" loading="lazy"></picture>
       <p class="review-note">*Support imprimé par une cliente</p>
       <div class="review-who"><svg><use href="#i-user"/></svg>Annick D., Liège (Belgique)</div>
       <div class="stars" aria-label="5 étoiles sur 5"><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg></div>
@@ -155,7 +155,7 @@
     </article>
 
     <article class="review">
-      <img class="review-photo" src="assets/img/fr/review-silvia.webp" width="480" height="608" alt="Femme souriante montrant les recettes sur sa tablette" loading="lazy">
+      <picture><source media="(min-width: 768px)" srcset="assets/img/fr/review-silvia-lg.webp" width="720" height="912"><img class="review-photo" src="assets/img/fr/review-silvia.webp" width="480" height="608" alt="Femme souriante montrant les recettes sur sa tablette" loading="lazy"></picture>
       <div class="review-who"><svg><use href="#i-user"/></svg>Monique R., Lausanne (Suisse)</div>
       <div class="stars" aria-label="5 étoiles sur 5"><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg></div>
       <h3>Ça vaut vraiment le coup&nbsp;!</h3>
@@ -163,7 +163,7 @@
     </article>
 
     <article class="review">
-      <img class="review-photo" src="assets/img/fr/review-maria-jose.webp" width="480" height="608" alt="Femme tenant le livre de recettes imprimé" loading="lazy">
+      <picture><source media="(min-width: 768px)" srcset="assets/img/fr/review-maria-jose-lg.webp" width="720" height="912"><img class="review-photo" src="assets/img/fr/review-maria-jose.webp" width="480" height="608" alt="Femme tenant le livre de recettes imprimé" loading="lazy"></picture>
       <div class="review-who"><svg><use href="#i-user"/></svg>Josiane S., Esch-sur-Alzette (Luxembourg)</div>
       <div class="stars" aria-label="5 étoiles sur 5"><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg></div>
       <h3>À découvrir&nbsp;!</h3>
@@ -171,7 +171,7 @@
     </article>
 
     <article class="review">
-      <img class="review-photo" src="assets/img/fr/review-margarida.webp" width="480" height="608" alt="Femme montrant la couverture du livre sur son téléphone" loading="lazy">
+      <picture><source media="(min-width: 768px)" srcset="assets/img/fr/review-margarida-lg.webp" width="720" height="912"><img class="review-photo" src="assets/img/fr/review-margarida.webp" width="480" height="608" alt="Femme montrant la couverture du livre sur son téléphone" loading="lazy"></picture>
       <div class="review-who"><svg><use href="#i-user"/></svg>Martine G., Bruxelles (Belgique)</div>
       <div class="stars" aria-label="5 étoiles sur 5"><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg></div>
       <h3>Excellent rapport qualité-prix&nbsp;!</h3>
@@ -179,15 +179,15 @@
     </article>
 
     <article class="review">
-      <img class="review-photo" src="assets/img/fr/review-joana.webp" width="480" height="608" alt="Femme dans sa cuisine avec le livre sur tablette et une tasse" loading="lazy">
-      <div class="review-who"><svg><use href="#i-user"/></svg>Patricia M., Monte-Carlo (Monaco)</div>
+      <picture><source media="(min-width: 768px)" srcset="assets/img/fr/review-joana-lg.webp" width="720" height="912"><img class="review-photo" src="assets/img/fr/review-joana.webp" width="480" height="608" alt="Homme dans sa cuisine avec le livre sur tablette et une tasse" loading="lazy"></picture>
+      <div class="review-who"><svg><use href="#i-user"/></svg>Patrick M., Monte-Carlo (Monaco)</div>
       <div class="stars" aria-label="5 étoiles sur 5"><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg></div>
       <h3>J'AI SUIVI LA RECETTE ET VOILÀ LE RÉSULTAT.... &#x1F60D;</h3>
       <p>J'ai suivi la recette et c'était exactement comme sur la photo&nbsp;!!! toute la famille a adoré...</p>
     </article>
 
     <article class="review">
-      <img class="review-photo" src="assets/img/fr/review-carla.webp" width="480" height="608" alt="Tablette avec le livre de recettes à côté d'une assiette de saumon aux légumes" loading="lazy">
+      <picture><source media="(min-width: 768px)" srcset="assets/img/fr/review-carla-lg.webp" width="720" height="912"><img class="review-photo" src="assets/img/fr/review-carla.webp" width="480" height="608" alt="Tablette avec le livre de recettes à côté d'une assiette de saumon aux légumes" loading="lazy"></picture>
       <div class="review-who"><svg><use href="#i-user"/></svg>Brigitte F., Genève (Suisse)</div>
       <div class="stars" aria-label="5 étoiles sur 5"><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg></div>
       <h3>J'adore</h3>
@@ -195,7 +195,7 @@
     </article>
 
     <article class="review">
-      <img class="review-photo" src="assets/img/fr/review-maria-jf.webp" width="480" height="608" alt="Femme souriante avec le livre de recettes sur sa tablette" loading="lazy">
+      <picture><source media="(min-width: 768px)" srcset="assets/img/fr/review-maria-jf-lg.webp" width="720" height="912"><img class="review-photo" src="assets/img/fr/review-maria-jf.webp" width="480" height="608" alt="Femme souriante avec le livre de recettes sur sa tablette" loading="lazy"></picture>
       <div class="review-who"><svg><use href="#i-user"/></svg>Sylvie R., Bordeaux (France)</div>
       <div class="stars" aria-label="5 étoiles sur 5"><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg></div>
       <h3>Simple et varié</h3>
@@ -208,7 +208,7 @@
   <section class="offer" id="oferta">
     <h2>Ne laissez pas passer cette occasion&nbsp;! Des recettes <u>de chez nous</u> sans sucre ajouté, sans farine et sans gluten.</h2>
     <p class="offer-lead">Aujourd'hui seulement, profitez de <strong>65&nbsp;% DE RÉDUCTION</strong>, soit un <strong>paiement unique</strong> de 19,99&nbsp;€ et un <strong>accès immédiat</strong>, avec toutes les mises à jour que nous publions régulièrement.</p>
-    <img class="offer-mockup" src="assets/img/fr/oferta-mockup.webp" width="800" height="600" alt="Livre numérique + de 500 recettes anti-inflammatoires sur tablette et téléphone avec les couvertures des 6 bonus, à côté d'Hélène Moreau" loading="lazy">
+    <picture><source media="(min-width: 768px)" srcset="assets/img/fr/oferta-mockup-lg.webp" width="1320" height="990"><img class="offer-mockup" src="assets/img/fr/oferta-mockup.webp" width="800" height="600" alt="Livre numérique + de 500 recettes anti-inflammatoires sur tablette et téléphone avec les couvertures des 6 bonus, à côté d'Hélène Moreau" loading="lazy"></picture>
     <p class="offer-urgent">Réduction à durée limitée</p>
     <p class="offer-old">Prix normal&nbsp;: <s>57,95&nbsp;€</s></p>
     <p class="offer-today">Offre valable aujourd'hui seulement,<br><u class="js-today">08/12/2026</u></p>
@@ -219,17 +219,17 @@
   <!-- 6. BONUS -->
   <h2 class="bonus-head">Avec votre <strong>achat aujourd'hui</strong>, recevez <strong>6 bonus exclusifs&nbsp;:</strong></h2>
   <ul class="bonus">
-    <li><img src="assets/img/fr/bonus-1-jejum.webp" width="240" height="354" alt="Couverture du bonus Guide du jeûne intermittent pour débutants" loading="lazy"><h3>Guide du jeûne intermittent pour débutants</h3><p>Découvrez comment pratiquer le jeûne intermittent sans stress, en douceur, et prendre soin de votre digestion au naturel.</p></li>
-    <li><img src="assets/img/fr/bonus-2-detox.webp" width="240" height="354" alt="Couverture du bonus Défi détox 31 jours et recettes saines" loading="lazy"><h3>Défi détox 31&nbsp;jours &amp; recettes saines</h3><p>Un mois de recettes anti-inflammatoires pour faire le plein d'énergie et vous sentir plus légère, jour après jour.</p></li>
-    <li><img src="assets/img/fr/bonus-3-reset-hormonal.webp" width="240" height="354" alt="Couverture du bonus Bien-être hormonal au féminin en 21 jours" loading="lazy"><h3>Bien-être hormonal au féminin en 21&nbsp;jours</h3><p>Alimentation consciente, exercices doux et petits rituels quotidiens pour accompagner votre équilibre hormonal.</p></li>
-    <li><img src="assets/img/fr/bonus-4-keto.webp" width="240" height="354" alt="Couverture du bonus Guide keto facile" loading="lazy"><h3>Guide keto facile</h3><p>Adoptez l'alimentation cétogène sans prise de tête, avec des plats savoureux et simples, sans compter les calories ni les macros.</p></li>
-    <li><img src="assets/img/fr/bonus-5-reset-emocional.webp" width="240" height="354" alt="Couverture du bonus Reset émotionnel et alimentation consciente" loading="lazy"><h3>Reset émotionnel et alimentation consciente</h3><p>Des recettes nourrissantes et des rituels d'écoute de soi pour mieux gérer le stress du quotidien et prendre soin de votre bien-être.</p></li>
-    <li><img src="assets/img/fr/bonus-6-anticelulite.webp" width="240" height="354" alt="Couverture du bonus Programme anticellulite naturel en 14 jours" loading="lazy"><h3>Programme anticellulite naturel en 14&nbsp;jours</h3><p>Des recettes, des habitudes simples et des exercices doux à faire chez vous pour aider à réduire la sensation de gonflement et l'aspect peau d'orange.</p></li>
+    <li><picture><source media="(min-width: 768px)" srcset="assets/img/fr/bonus-1-jejum-lg.webp" width="480" height="708"><img src="assets/img/fr/bonus-1-jejum.webp" width="240" height="354" alt="Couverture du bonus Guide du jeûne intermittent pour débutants" loading="lazy"></picture><h3>Guide du jeûne intermittent pour débutants</h3><p>Découvrez comment pratiquer le jeûne intermittent sans stress, en douceur, et prendre soin de votre digestion au naturel.</p></li>
+    <li><picture><source media="(min-width: 768px)" srcset="assets/img/fr/bonus-2-detox-lg.webp" width="480" height="708"><img src="assets/img/fr/bonus-2-detox.webp" width="240" height="354" alt="Couverture du bonus Défi détox 31 jours et recettes saines" loading="lazy"></picture><h3>Défi détox 31&nbsp;jours &amp; recettes saines</h3><p>Un mois de recettes anti-inflammatoires pour faire le plein d'énergie et vous sentir plus légère, jour après jour.</p></li>
+    <li><picture><source media="(min-width: 768px)" srcset="assets/img/fr/bonus-3-reset-hormonal-lg.webp" width="480" height="708"><img src="assets/img/fr/bonus-3-reset-hormonal.webp" width="240" height="354" alt="Couverture du bonus Bien-être hormonal au féminin en 21 jours" loading="lazy"></picture><h3>Bien-être hormonal au féminin en 21&nbsp;jours</h3><p>Alimentation consciente, exercices doux et petits rituels quotidiens pour accompagner votre équilibre hormonal.</p></li>
+    <li><picture><source media="(min-width: 768px)" srcset="assets/img/fr/bonus-4-keto-lg.webp" width="480" height="708"><img src="assets/img/fr/bonus-4-keto.webp" width="240" height="354" alt="Couverture du bonus Guide keto facile" loading="lazy"></picture><h3>Guide keto facile</h3><p>Adoptez l'alimentation cétogène sans prise de tête, avec des plats savoureux et simples, sans compter les calories ni les macros.</p></li>
+    <li><picture><source media="(min-width: 768px)" srcset="assets/img/fr/bonus-5-reset-emocional-lg.webp" width="480" height="708"><img src="assets/img/fr/bonus-5-reset-emocional.webp" width="240" height="354" alt="Couverture du bonus Reset émotionnel et alimentation consciente" loading="lazy"></picture><h3>Reset émotionnel et alimentation consciente</h3><p>Des recettes nourrissantes et des rituels d'écoute de soi pour mieux gérer le stress du quotidien et prendre soin de votre bien-être.</p></li>
+    <li><picture><source media="(min-width: 768px)" srcset="assets/img/fr/bonus-6-anticelulite-lg.webp" width="480" height="708"><img src="assets/img/fr/bonus-6-anticelulite.webp" width="240" height="354" alt="Couverture du bonus Programme anticellulite naturel en 14 jours" loading="lazy"></picture><h3>Programme anticellulite naturel en 14&nbsp;jours</h3><p>Des recettes, des habitudes simples et des exercices doux à faire chez vous pour aider à réduire la sensation de gonflement et l'aspect peau d'orange.</p></li>
   </ul>
 
   <!-- 7. SENTEZ-VOUS LEGERE -->
   <section class="light">
-    <img class="light-plate" src="assets/img/sente-prato.webp" width="680" height="554" alt="Assiette de salade aux boulettes, pâtes et tomates cerises" loading="lazy">
+    <picture><source media="(min-width: 768px)" srcset="assets/img/sente-prato-lg.webp" width="1200" height="977"><img class="light-plate" src="assets/img/sente-prato.webp" width="680" height="554" alt="Assiette de salade aux boulettes, pâtes et tomates cerises" loading="lazy"></picture>
     <p class="light-tag">Téléchargez-le dès aujourd'hui et changez votre quotidien</p>
     <div class="light-panel">
       <h2>Sentez-vous légère, pleine d'énergie et sans inconfort&nbsp;: c'est possible&nbsp;!</h2>
@@ -254,7 +254,7 @@
   <section class="offer">
     <h2>Ne laissez pas passer cette occasion&nbsp;! Des recettes <u>de chez nous</u> sans sucre ajouté, sans farine et sans gluten.</h2>
     <p class="offer-lead">Aujourd'hui seulement, profitez de <strong>65&nbsp;% DE RÉDUCTION</strong>, soit un <strong>paiement unique</strong> de 19,99&nbsp;€ et un <strong>accès immédiat</strong>, avec toutes les mises à jour que nous publions régulièrement.</p>
-    <img class="offer-mockup" src="assets/img/fr/oferta-mockup.webp" width="800" height="600" alt="Livre numérique + de 500 recettes anti-inflammatoires sur tablette et téléphone avec les couvertures des 6 bonus, à côté d'Hélène Moreau" loading="lazy">
+    <picture><source media="(min-width: 768px)" srcset="assets/img/fr/oferta-mockup-lg.webp" width="1320" height="990"><img class="offer-mockup" src="assets/img/fr/oferta-mockup.webp" width="800" height="600" alt="Livre numérique + de 500 recettes anti-inflammatoires sur tablette et téléphone avec les couvertures des 6 bonus, à côté d'Hélène Moreau" loading="lazy"></picture>
     <p class="offer-urgent">Réduction à durée limitée</p>
     <p class="offer-old">Prix normal&nbsp;: <s>57,95&nbsp;€</s></p>
     <p class="offer-today">Offre valable aujourd'hui seulement,<br><u class="js-today">08/12/2026</u></p>
@@ -299,7 +299,6 @@
   <!-- 11. AVERTISSEMENT -->
   <footer class="legal">
     <p><strong>Avertissement&nbsp;:</strong> Ce contenu est fourni à titre informatif uniquement et <u>ne remplace pas un avis, un diagnostic ou un traitement médical ou nutritionnel.</u> Consultez un professionnel de santé avant de modifier votre alimentation, en particulier si vous avez un problème de santé ou si vous prenez un traitement. Les résultats peuvent varier d'une personne à l'autre.</p>
-    <p><strong>Note&nbsp;:</strong> Hélène Moreau est un personnage numérique créé pour représenter la marque et transmettre les contenus de ce projet.</p>
   </footer>
 
 </main>
