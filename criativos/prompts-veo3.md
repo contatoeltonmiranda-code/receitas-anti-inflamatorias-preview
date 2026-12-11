@@ -205,7 +205,7 @@ Audio (natural sound only): plate set down, boxes and bottles stacking, fingerti
 No dialogue, no voice-over, no singing, no music, no on-screen text, no subtitles, no captions. All packaging and containers are plain, unbranded and blank, with no printed text, no logos, no watermark. No recognizable face anywhere.
 ```
 
-## 3.2: Combien avez-vous déjà dépensé ? / Le chiffre: 19,99 € sur la tablette (0:08 a 0:15)
+## 3.2: Combien avez-vous déjà dépensé ? / Le chiffre: 19,90 € sur la tablette (0:08 a 0:15)
 
 ```
 Look: authentic home-made UGC footage filmed on a smartphone, vertical 9:16, camera fixed on a small stand at about 45 degrees (no camera movement unless stated), realistic textures, shallow depth of field, natural imperfections, no stylization, no filters. Duration: 8 seconds, native ambient audio on.
